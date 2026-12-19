@@ -1,0 +1,36 @@
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Database files
+*.ibd
+*.ibdata
+*.ibdtmp
+*.log
+*.pid
+
+# Docker local data
+docker/data/
+docker/mysql/data/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
