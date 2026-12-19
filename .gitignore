@@ -34,3 +34,5 @@ tmp/
 temp/
 *.tmp
 
+# DBIncident - Local forensic evidence
+scenarios/001-data-destruction/evidence/raw/backups/*.sql
